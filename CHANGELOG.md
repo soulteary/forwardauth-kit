@@ -10,6 +10,15 @@ also changes the module path. The current one is
 
 ## [Unreleased]
 
+## [3.0.10] - 2026-12-05
+
+### Changed
+
+- Update the Fiber adapter dependencies: fasthttp from v1.80.0 to v1.81.0,
+  gofiber/schema from v1.10.2 to v1.11.1, and gofiber/utils/v2 from v2.6.5
+  to v2.6.6.
+
+
 ## [3.0.9] - 2026-11-26
 
 ### Changed
